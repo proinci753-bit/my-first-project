@@ -1,2 +1,3 @@
-# my-first-project
-My first coding project
+Hello! I'm learning programming.
+
+This is my first GitHub repository.
